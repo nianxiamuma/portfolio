@@ -15,3 +15,6 @@ teses = teses.JPG
 原片标识 HLTV（victory、karrigan、kyousuke、monesy、teses），ESL（confetti、cup）。其他照片未提供独立署名信息。
 赛事记录 https://www.hltv.org/news/44972/falcons-sweep-furia-to-win-iem-cologne-major
 niko-mobile = 首页/niko.png
+
+场馆与奖杯照片由站主提供，原图标识 HLTV。
+https://www.hltv.org/gallery/13127/iem-cologne-major-2026-day-9
