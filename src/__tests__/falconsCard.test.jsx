@@ -22,7 +22,7 @@ it('五人阵容与七张纪念照分面展示，连点仅翻一次，换图后�
   vi.stubGlobal('matchMedia', () => ({ matches: false }))
   render(<FalconsCard />)
   expect(screen.getAllByRole('button').slice(0, 5).map(b => b.getAttribute('aria-label').split(' ')[0]))
-    .toEqual(['NiKo', 'm0NESY', 'karrigan', 'kyousuke', 'TeSeS'])
+    .toEqual(['m0NESY', 'NiKo', 'karrigan', 'kyousuke', 'TeSeS'])
   const flip = screen.getByRole('button', { name: '夺冠影像' })
   fireEvent.click(flip)
   fireEvent.click(flip)
