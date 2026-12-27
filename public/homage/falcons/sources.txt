@@ -1,0 +1,17 @@
+embrace = A4EC5C7B-1E11-4CBA-A132-877522B0E77D.png
+victory = IMG_0045.JPG
+confetti = IMG_0090.JPG
+cup = IMG_0092.JPG
+portrait = IMG_0902(20260630-211858).JPG
+outside = IMG_2287.JPG
+black = IMG_2288.JPG
+karrigan = karrigan.JPG
+kyousuke = kyousuke.JPG
+monesy = monesy.JPG
+niko = niko.png
+teses = teses.JPG
+
+来源为站主提供的 teamf 原片，站主确认允许公开展示。正面来自「首页」，背面来自「其他」。-sm 为缩略图。
+原片标识 HLTV（victory、karrigan、kyousuke、monesy、teses），ESL（confetti、cup）。其他照片未提供独立署名信息。
+赛事记录 https://www.hltv.org/news/44972/falcons-sweep-furia-to-win-iem-cologne-major
+niko-mobile = 首页/niko.png

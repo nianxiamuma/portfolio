@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 
+import FalconsCard from '../components/FalconsCard'
 import HomeIntro from '../components/HomeIntro'
 import Hero from '../components/Hero'
 import About from '../components/About'
@@ -33,9 +34,12 @@ export default function HomePage() {
       <About />
       {/* 信封区（From the desk of）挪到工具箱之前：下滑先读来信，再进工具列表 */}
       <Story />
-      <Features />
-      <Segments />
-      <Contact />
+      <div className="home-collection">
+        <FalconsCard />
+        <Features />
+        <Segments />
+        <Contact />
+      </div>
     </>
   )
 }

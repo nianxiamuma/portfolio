@@ -55,6 +55,15 @@ export const INDEX_CARDS = [
     to: '/sources',
   },
   {
+    id: 'homage-falcons',
+    group: 'sections',
+    icon: 'sparkles',
+    title: '2026 Cologne Major',
+    subtitle: 'TEAM FALCONS',
+    desc: '冠军阵容与夺冠影像',
+    to: '/?nointro#homage-falcons',
+  },
+  {
     id: 'features',
     group: 'sections',
     icon: 'wrench',

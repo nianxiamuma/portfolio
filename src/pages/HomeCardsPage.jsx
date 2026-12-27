@@ -38,7 +38,7 @@ function CardBody({ card, order }) {
   return (
     <>
       <span className="absolute right-5 top-5 font-mono text-[10px] tracking-[0.2em] text-slate-600">
-        {String(order).padStart(2, '0')}
+        {card.id !== 'homage-falcons' && String(order).padStart(2, '0')}
       </span>
       <Icon className="h-5 w-5 text-neon-lime/80" aria-hidden />
       <h3 className="mt-7 text-lg font-semibold text-white">{card.title}</h3>

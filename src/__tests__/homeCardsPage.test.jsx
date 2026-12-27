@@ -10,7 +10,7 @@ import { INDEX_CARDS, INDEX_GROUPS, cardsOf, sectionIdOf } from '../data/indexCa
 const REAL_ROUTES = ['/', '/home', '/about', '/glimmer', '/guestbook', '/sources']
 
 /** HomePage 的首页区块 id（与各组件里 section 的 id 一致） */
-const REAL_SECTIONS = ['features', 'fragments', 'story', 'slot']
+const REAL_SECTIONS = ['homage-falcons', 'features', 'fragments', 'story', 'slot']
 
 const renderPage = () =>
   render(

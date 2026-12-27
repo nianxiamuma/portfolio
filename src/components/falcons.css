@@ -1,0 +1,134 @@
+.home-collection {
+  position: relative;
+  background: linear-gradient(#101419, #0c1119 38%, #090d13);
+}
+.home-collection::before {
+  content: "";
+  position: absolute;
+  inset: -90px 0 100%;
+  background: linear-gradient(transparent, #101419);
+  pointer-events: none;
+}
+main:has(.home-collection) + footer { background: #090d13; backdrop-filter: none; }
+.fc {
+  width: min(1100px, 88%, max(640px, 160svh - 460px));
+  margin: auto;
+  padding: 90px 0;
+  position: relative;
+  color: #f7f3e9;
+  scroll-margin-top: 6px;
+  --gold: #e2c998;
+}
+.fc header { margin-bottom: 20px; }
+.fc header p { font: 11px monospace; letter-spacing: .34em; color: var(--gold); margin-bottom: 8px; }
+.fc.archive-homage header h2 {
+  font: 400 clamp(30px, 4vw, 54px)/1.06 Georgia, serif;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+.fc-card { position: relative; aspect-ratio: 16/10; overflow: hidden; }
+.fc-front, .fc-back {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  overflow: hidden;
+  gap: 1px;
+  background: #928672;
+  transition: opacity .32s ease, transform .38s ease-out;
+}
+.fc-card [aria-hidden="true"]:is(.fc-front, .fc-back) {
+  opacity: 0;
+  transform: scale(1.018);
+  pointer-events: none;
+}
+.fc button { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.fc :is(button,a):focus-visible { outline: 3px solid #ffdfa3; outline-offset: -4px; }
+.fc img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.fc-front { grid-template: repeat(2,50%) / repeat(2,50%); }
+.fc-player, .fc-grid button { position: relative; overflow: hidden; min-height: 0; min-width: 0; background: #0c1013; }
+.fc-player:nth-child(3) {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%,-50%);
+  width: 28%;
+  aspect-ratio: 1;
+  z-index: 1;
+  border-radius: 50%;
+  border: 2px solid #cdb788;
+  box-shadow: 0 0 0 4px #090d12ac, 0 4px 24px #0007;
+}
+.fc-player span {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 40px 5% 4%;
+  color: #d1e5da;
+  background: linear-gradient(transparent,#041110ed);
+  font-size: clamp(12px,1.2vw,16px);
+  letter-spacing: .075em;
+  text-align: left;
+}
+.fc-player:nth-child(2) span { text-align: right; }
+
+.fc-player:nth-child(5) span { text-align: right; }
+.fc-player:nth-child(3) span { text-align: center; padding-bottom: 8%; }
+.fc-back {
+  grid-template-rows: minmax(0,1fr) 18%;
+  gap: clamp(6px,1vw,14px);
+  background: #101419;
+}
+.fc-main {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+}
+.fc-main .fc-haze {
+  position: absolute;
+  inset: 0;
+  filter: blur(38px) brightness(.27);
+  z-index: -1;
+}
+.fc-main .fc-photo { object-fit: contain; }
+.fc-grid {
+  display: flex;
+  justify-content: center;
+  gap: clamp(4px,.6vw,10px);
+  min-height: 0;
+}
+.fc-grid button { height: 100%; background: transparent; }
+.fc-grid img { width: auto; object-fit: contain; opacity: .8; transition: opacity .2s; }
+.fc-grid button:is(:hover,:focus-visible) img { opacity: 1; }
+.fc-actions { display: flex; justify-content: center; margin-top: 10px; }
+.fc-actions button {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 14px;
+  padding: 0 14px;
+  min-height: 46px;
+  font-size: 13px;
+  letter-spacing: .18em;
+  color: #dddcd3;
+}
+.fc-actions svg { transition: translate .25s ease; }
+.fc-actions button:hover { color: var(--gold); }
+.fc-actions button:hover svg { translate: 5px; }
+.fc:has([data-back=true]) .fc-actions button { flex-direction: row; }
+.fc:has([data-back=true]) .fc-actions svg { transform: scaleX(-1); }
+.fc:has([data-back=true]) .fc-actions button:hover svg { translate: -5px; }
+@media (max-width: 700px) {
+  .fc { width: min(92%, 500px); }
+  .fc header { margin-bottom: 16px; }
+  .fc-card { aspect-ratio: 1.06; }
+  .fc-player:nth-child(3) { width: 33%; }
+  .fc-player:nth-child(4) img { object-position: 39% 50%; }
+  .fc-back { grid-template-rows: 1fr 20%; gap: 8px; }
+  .fc-grid { align-items: center; container-type: inline-size; }
+  .fc-grid button { height: 100%; display: grid; place-items: center; }
+  .fc-grid img { width: auto; height: 11.3cqw; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fc-card, .fc-front, .fc-back, .fc-grid img, .fc-actions svg { transition: none !important; }
+}
